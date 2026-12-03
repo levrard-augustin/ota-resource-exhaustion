@@ -184,5 +184,5 @@ Copiez ensuite `swupdate-cert.pem` sur le Raspberry Pi (ex. `/home/admin/swupdat
 
 ## Contact
 
-- **Augustin Levrard** — Étudiant ingénieur (ESIEA / UQAC)
-- **GitHub :** [@GuGuSt1](https://github.com/GuGuSt1) · **LinkedIn :** [Augustin Levrard](https://www.linkedin.com/in/augustin-levrard-074aa6308) · **Email :** [levrard.augustin1@gmail.com](mailto:levrard.augustin1@gmail.com)
+- **Augustin Levrard** — Étudiant ingénieur (ESIEA)
+- **LinkedIn :** [Augustin Levrard](https://www.linkedin.com/in/augustin-levrard-074aa6308) · **Email :** [levrard.augustin1@gmail.com](mailto:levrard.augustin1@gmail.com)
