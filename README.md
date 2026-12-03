@@ -26,9 +26,9 @@
 
 | Rôle | Nom | Affiliation | Profil GitHub |
 | :--- | :--- | :--- | :--- |
-| **Commanditaire** | Jean Decian | UQAC | [@jeandecian](https://github.com/jeandecian) |
-| **Étudiant / Développeur** | Augustin Levrard | UQAC (Échange ESIEA) | [@GuGuSt1](https://github.com/GuGuSt1) |
-| **Étudiant / Développeur** | Jules Masson | UQAC | [@Weetex0-0](https://github.com/Weetex0-0) |
+| **Commanditaire** | Jean Decian | UQAC |
+| **Étudiant / Développeur** | Augustin Levrard | UQAC (Échange ESIEA) |
+| **Étudiant / Développeur** | Jules Masson | UQAC (Échange ESIEA) |
 
 ---
 
