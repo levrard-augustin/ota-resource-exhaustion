@@ -1,0 +1,12 @@
+software =
+{
+    version = "1.0";
+    hardware-compatibility = ["rpi"];
+    files: (
+        {
+            filename = "kernel8.img";
+            path = "/tmp/update_test";
+            sha256 = "c6eb11fa5530b52d9ad7182e6ee7f085de50fc07b480e91ec0f301c6fc5d6f47";
+        }
+    );
+};
