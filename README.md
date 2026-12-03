@@ -24,7 +24,7 @@
 
 ## Équipe & Collaborateurs
 
-| Rôle | Nom | Affiliation | Profil GitHub |
+| Rôle | Nom | Affiliation |
 | :--- | :--- | :--- | :--- |
 | **Commanditaire** | Jean Decian | UQAC |
 | **Étudiant / Développeur** | Augustin Levrard | UQAC (Échange ESIEA) |
