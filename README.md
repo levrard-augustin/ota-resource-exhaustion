@@ -25,7 +25,7 @@
 ## Équipe & Collaborateurs
 
 | Rôle | Nom | Affiliation |
-| :--- | :--- | :--- | :--- |
+| :--- | :--- | :--- |
 | **Commanditaire** | Jean Decian | UQAC |
 | **Étudiant / Développeur** | Augustin Levrard | UQAC (Échange ESIEA) |
 | **Étudiant / Développeur** | Jules Masson | UQAC (Échange ESIEA) |
